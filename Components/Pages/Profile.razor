@@ -1,0 +1,25 @@
+@page "/profile"
+
+<div class="profile-page" style="text-align:center; padding:20px;">
+
+    <!-- Student Photo -->
+    <img src="@photoPath" alt="Student Photo" style="width:200px; height:auto; border-radius:10px; margin-bottom:20px;" />
+
+    <!-- Student Name -->
+    <h2>studentName: @studentName</h2>
+
+    <!-- Course Name -->
+    <p><strong>Course:</strong> @courseName</p>
+
+    <!-- Batch Year -->
+    <p><strong>Batch Year:</strong> @batchYear</p>
+
+</div>
+
+@code {
+    // Static values stored in variables
+    private string photoPath = "https://www.theamericanacademy.com/cdn/shop/articles/1154551314197032.w2jwTajEFOv5KmkfpDWz_height640_800x.png?v=1576868846";
+    private string studentName = "Aaditya Sigdel";
+    private string courseName = "Computer Science";
+    private string batchYear = "2025";
+}
